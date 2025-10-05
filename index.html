@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Picture Maze Puzzle</title>
+</head>
+<body>
+
+<h1>🔒 The Picture Maze</h1>
+<p>Choose carefully — only one path leads to victory!</p>
+
+<!-- Start -->
+<section id="start">
+  <p>You stand at the entrance of a dark maze.</p>
+  <img src="maze.jpg" alt="Maze Entrance" width="300"><br>
+  <button onclick="go('a')">Go Left</button>
+  <button onclick="go('b')">Go Right</button>
+</section>
+
+<!-- Path A -->
+<section id="a">
+  <p>The tunnel splits into two paths again.</p>
+  <img src="tunnel.jpg" alt="Dark Tunnel" width="300"><br>
+  <button onclick="go('c')">Take the narrow passage</button>
+  <button onclick="go('trap1')">Take the wide passage</button>
+</section>
+
+<!-- Path B -->
+<section id="b">
+  <p>💀 You fall into a pit. Dead end!</p>
+  <img src="fall.jpg" alt="Pitfall" width="300"><br>
+  <button onclick="go('start')">🔄 Restart</button>
+</section>
+
+<!-- Path C -->
+<section id="c">
+  <p>You find a staircase going down and a ladder going up.</p>
+  <img src="ladder.jpg" alt="Staircase and Ladder" width="300"><br>
+  <button onclick="go('trap2')">Climb the ladder</button>
+  <button onclick="go('d')">Descend the stairs</button>
+</section>
+
+<!-- Trap 1 -->
+<section id="trap1">
+  <p>⚠️ The wide passage collapses! You are trapped.</p>
+  <img src="dark.jpg" alt="Collapsed Tunnel" width="300"><br>
+  <button onclick="go('start')">🔄 Restart</button>
+</section>
+
+<!-- Trap 2 -->
+<section id="trap2">
+  <p>🚪 The ladder leads to a locked gate. No escape.</p>
+  <img src="gate.jpg" alt="Locked Gate" width="300"><br>
+  <button onclick="go('start')">🔄 Restart</button>
+</section>
+
+<!-- Path D -->
+<section id="d">
+  <p>You reach a door with two keys: silver and gold.</p>
+  <img src="key.jpg" alt="Mysterious Door" width="300"><br>
+  <button onclick="go('trap3')">Use the silver key</button>
+  <button onclick="go('win')">Use the gold key</button>
+</section>
+
+<!-- Trap 3 -->
+<section id="trap3">
+  <p>🏹 The silver key triggers poison darts! Game Over.</p>
+  <img src="darts.jpg" alt="Trap Darts" width="300"><br>
+  <button onclick="go('start')">🔄 Restart</button>
+</section>
+
+<!-- WIN -->
+<section id="win">
+  <p>🎉 YOU ESCAPED THE MAZE!</p>
+  <p>Surprise: You found the hidden treasure 💎✨</p>
+  <img src="treasure.jpg" alt="Treasure Chest" width="300"><br>
+  <button onclick="go('start')">Play Again</button>
+</section>
+
+</body>
+</html>
